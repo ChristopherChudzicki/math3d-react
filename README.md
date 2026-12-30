@@ -1,6 +1,8 @@
-# Math3d-React [![Build Status](https://travis-ci.com/ChristopherChudzicki/math3d-react.svg?branch=master)](https://travis-ci.com/ChristopherChudzicki/math3d-react)
+# Math3d-React (legacy)
 
-Live at [math3d.org](https://www.math3d.org)
+**This repository is no longer maintained.** Math3d has been rewritten, and [math3d.org](https://www.math3d.org) now runs from [ChristopherChudzicki/math3d](https://github.com/ChristopherChudzicki/math3d). Please [open issues there](https://github.com/ChristopherChudzicki/math3d/issues).
+
+This version of the site is at [old.math3d.org](https://old.math3d.org) for now.
 
 ## Package Anatomy
 
