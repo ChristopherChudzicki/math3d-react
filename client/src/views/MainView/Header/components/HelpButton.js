@@ -48,14 +48,14 @@ export default function HelpButton() {
             <a
               target="_blank"
               rel="noopener noreferrer"
-              href="https://github.com/ChristopherChudzicki/math3d-react/issues"
+              href="https://github.com/ChristopherChudzicki/math3d/issues"
             >
               Open an issue on Github.
             </a>
           </li>
           <li>
             <ContactIcon type="mail" />
-            Email <Email>math3dapp@gmail.com</Email>
+            Email <Email>help@math3d.org</Email>
           </li>
         </ContactList>
       </HelpPopoverContainer>
